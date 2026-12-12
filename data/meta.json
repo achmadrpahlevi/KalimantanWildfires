@@ -1,0 +1,183 @@
+{
+  "generated_utc": "2026-12-12T11:49:31Z",
+  "scene_utc": "2026-12-11T04:20:00Z",
+  "scene_local": "2026-12-11 11:20",
+  "tz_label": "WIB",
+  "tz_offset_hours": 7,
+  "stale_after_minutes": 90,
+  "age_minutes_at_build": 1889.5,
+  "daylight": false,
+  "frozen": true,
+  "bounds": [
+    [
+      -5.0,
+      100.0
+    ],
+    [
+      8.0,
+      120.0
+    ]
+  ],
+  "view_bounds": [
+    [
+      -7.0,
+      100.0
+    ],
+    [
+      8.0,
+      128.0
+    ]
+  ],
+  "focus": [
+    0.5,
+    114.0
+  ],
+  "grid": {
+    "nx": 1000,
+    "ny": 650,
+    "res_deg": 0.02
+  },
+  "caption": "Indicative short-range smoke movement, daytime only. Not an official forecast \u2014 see BMKG and ASMC.",
+  "layers": {
+    "now": "smoke_now.png",
+    "obscured": "obscured.png",
+    "forecast": [
+      {
+        "minutes": 30,
+        "file": "fcst_030.png",
+        "valid_utc": "2026-12-11T04:50:00Z",
+        "valid_local": "11:50"
+      },
+      {
+        "minutes": 60,
+        "file": "fcst_060.png",
+        "valid_utc": "2026-12-11T05:20:00Z",
+        "valid_local": "12:20"
+      },
+      {
+        "minutes": 90,
+        "file": "fcst_090.png",
+        "valid_utc": "2026-12-11T05:50:00Z",
+        "valid_local": "12:50"
+      },
+      {
+        "minutes": 120,
+        "file": "fcst_120.png",
+        "valid_utc": "2026-12-11T06:20:00Z",
+        "valid_local": "13:20"
+      },
+      {
+        "minutes": 150,
+        "file": "fcst_150.png",
+        "valid_utc": "2026-12-11T06:50:00Z",
+        "valid_local": "13:50"
+      },
+      {
+        "minutes": 180,
+        "file": "fcst_180.png",
+        "valid_utc": "2026-12-11T07:20:00Z",
+        "valid_local": "14:20"
+      }
+    ]
+  },
+  "scene_stats": {
+    "water_fraction": 0.3877,
+    "valid_fraction": 0.9981,
+    "daylit_fraction": 1.0,
+    "cloud_fraction": 0.4191,
+    "obscured_fraction": 0.421,
+    "clear_fraction": 0.579,
+    "smoke_fraction": 0.0001,
+    "smoke_over_water_fraction": 0.0,
+    "mean_solar_elevation": 64.7531
+  },
+  "quality": {
+    "pair": [
+      "20261211_0350",
+      "20261211_0420"
+    ],
+    "pair_gap_minutes": 30.0,
+    "clear_fraction": 0.579,
+    "flow_rejected": false,
+    "suppressed": false,
+    "reason": "",
+    "median_speed_ms": 0.01,
+    "p95_speed_ms": 1.96,
+    "bearing_from_deg": 0.0,
+    "u_ms": -0.0,
+    "v_ms": -0.0,
+    "sample_cells": 128
+  },
+  "firms": {
+    "generated_utc": "2026-12-12T11:49:30Z",
+    "sources": [
+      "VIIRS_SNPP_NRT",
+      "VIIRS_NOAA20_NRT",
+      "MODIS_NRT"
+    ],
+    "day_range": 2,
+    "count": 3,
+    "min_frp_mw": 50.0,
+    "below_frp_floor": 322,
+    "stale": false,
+    "note": ""
+  },
+  "cities": [
+    {
+      "name": "Pontianak",
+      "lat": -0.02,
+      "lon": 109.34
+    },
+    {
+      "name": "Palangkaraya",
+      "lat": -2.21,
+      "lon": 113.92
+    },
+    {
+      "name": "Banjarmasin",
+      "lat": -3.32,
+      "lon": 114.59
+    },
+    {
+      "name": "Samarinda",
+      "lat": -0.5,
+      "lon": 117.15
+    },
+    {
+      "name": "Balikpapan",
+      "lat": -1.24,
+      "lon": 116.85
+    },
+    {
+      "name": "Kuching",
+      "lat": 1.55,
+      "lon": 110.34
+    },
+    {
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82
+    },
+    {
+      "name": "Kuala Lumpur",
+      "lat": 3.14,
+      "lon": 101.69
+    },
+    {
+      "name": "Johor Bahru",
+      "lat": 1.49,
+      "lon": 103.74
+    },
+    {
+      "name": "Malacca",
+      "lat": 2.19,
+      "lon": 102.25
+    },
+    {
+      "name": "Pekanbaru",
+      "lat": 0.51,
+      "lon": 101.45
+    }
+  ],
+  "frozen_reason": "sun too low over the domain (-18\u00b0); showing the last published scene, 11 Dec 11:20 WIB"
+}
